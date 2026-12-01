@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="th" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chalisa Yodsarawat — Full-Stack &amp; Java Software Developer Portfolio</title>
+  <meta name="description" content="Portfolio of Chalisa Yodsarawat — Full-Stack & Java Software Developer specializing in Enterprise Java, Complex SQL, and AI-Assisted Full-Stack Systems (FlowPolis, NexSpace, NexSales, NexSite)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/styles.css" />
+</head>
+<body>
+  <div class="ambient-glow"></div>
+
+  <!-- Sticky Navigation -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark">CY</span>
+        <span>Chalisa Yodsarawat</span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#projects" data-i18n="navProjects">โปรเจคเด่น</a>
+        <a href="#workflow" data-i18n="navWorkflow">AI Workflow</a>
+        <a href="#experience" data-i18n="navExperience">ประสบการณ์ &amp; ทักษะ</a>
+        <a href="#contact" data-i18n="navContact">ติดต่อ</a>
+      </nav>
+
+      <div class="nav-controls">
+        <button id="langToggle" class="control-btn" type="button" aria-label="Switch Language">🌐 EN / ไทย</button>
+        <button id="themeToggle" class="control-btn" type="button" aria-label="Switch Theme">☀ Light</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-grid">
+        <div>
+          <div class="eyebrow">
+            <span class="status-dot"></span>
+            <span data-i18n="eyebrow">พร้อมเริ่มงาน มกราคม 2027 • Full-Stack &amp; Java Developer</span>
+          </div>
+          <h1>
+            <span data-i18n="heroTitle1">ชาลิสา ยศราวาส</span><br />
+            <span class="gradient-text" data-i18n="heroTitle2">Enterprise Java &amp; AI-Assisted Full-Stack Developer</span>
+          </h1>
+          <p class="hero-subtitle" data-i18n="heroSubtitle"></p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span data-i18n="btnViewProjects">ดูผลงานทั้ง 4 โปรเจค</span> →
+            </a>
+            <a href="./assets/Chalisa_Yodsarawat_Resume.pdf" target="_blank" rel="noopener" class="btn btn-outline">
+              📄 <span data-i18n="btnDownloadResume">เปิดดู Resume (PDF)</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-value" data-i18n="stat1Val">3+ ปี</div>
+            <div class="stat-label" data-i18n="stat1Lbl">ประสบการณ์พัฒนาระบบ Enterprise &amp; SQL</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value" data-i18n="stat2Val">4 ระบบ</div>
+            <div class="stat-label" data-i18n="stat2Lbl">แพลตฟอร์ม Full-Stack ที่พัฒนาครบวงจรร่วมกับ AI</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value" data-i18n="stat3Val">131+ ตาราง</div>
+            <div class="stat-label" data-i18n="stat3Lbl">การออกแบบ Schema ฐานข้อมูล Multi-Tenant</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value" data-i18n="stat4Val">300+ ข้อ</div>
+            <div class="stat-label" data-i18n="stat4Lbl">ชุดทดสอบ Automated E2E &amp; Quality Gates</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section id="projects">
+      <div class="section-header">
+        <div class="section-tag" data-i18n="projTag">FEATURED CASE STUDIES</div>
+        <h2 class="section-title" data-i18n="projTitle">4 โปรเจค Full-Stack ที่ออกแบบและพัฒนาร่วมกับ AI</h2>
+        <p class="section-desc" data-i18n="projDesc"></p>
+      </div>
+
+      <div id="projectsGrid" class="projects-grid"></div>
+    </section>
+
+    <!-- AI Sandwich Workflow Section -->
+    <section id="workflow">
+      <div class="section-header">
+        <div class="section-tag" data-i18n="wfTag">ENGINEERING METHODOLOGY</div>
+        <h2 class="section-title" data-i18n="wfTitle">กระบวนการทำงานร่วมกับ AI แบบ "Sandwich Workflow"</h2>
+        <p class="section-desc" data-i18n="wfDesc"></p>
+      </div>
+
+      <div class="workflow-panel">
+        <div class="role-badges">
+          <span class="role-chip"><span class="dot-human"></span> <span data-i18n="roleHuman"></span></span>
+          <span class="role-chip"><span class="dot-claude"></span> <span data-i18n="roleClaude"></span></span>
+          <span class="role-chip"><span class="dot-ag"></span> <span data-i18n="roleAg"></span></span>
+        </div>
+        <div id="workflowGrid" class="wf-grid"></div>
+      </div>
+    </section>
+
+    <!-- Experience & Skills Section -->
+    <section id="experience">
+      <div class="section-header">
+        <div class="section-tag" data-i18n="expTag">BACKGROUND &amp; CAPABILITIES</div>
+        <h2 class="section-title" data-i18n="expTitle">ประสบการณ์ทำงานและทักษะทางเทคนิค</h2>
+      </div>
+
+      <div class="two-col">
+        <div class="card-box">
+          <h3 data-i18n="expColTitle">ประสบการณ์ทำงาน &amp; การศึกษา</h3>
+          <div id="experienceList"></div>
+        </div>
+
+        <div class="card-box">
+          <h3 data-i18n="skillColTitle">ทักษะทางเทคนิค (Technical Stack)</h3>
+          <div id="skillsList"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <div class="contact-banner">
+        <h2 data-i18n="contactTitle">สนใจพูดคุยหรือนัดสัมภาษณ์งาน</h2>
+        <p data-i18n="contactDesc"></p>
+        <div class="contact-links">
+          <a href="mailto:chalisa.yaa@gmail.com" class="btn btn-primary">✉ chalisa.yaa@gmail.com</a>
+          <a href="tel:0650145176" class="btn btn-outline">📞 065-014-5176</a>
+          <a href="./assets/Chalisa_Yodsarawat_Resume.pdf" target="_blank" rel="noopener" class="btn btn-outline">📄 Resume (PDF)</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      © 2026 Chalisa Yodsarawat • Khon Kaen, Thailand • Built for GitHub &amp; GitHub Pages
+    </div>
+  </footer>
+
+  <!-- Interactive Case Study Modal -->
+  <div id="projectModal" class="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <div id="modalCategory" class="section-tag" style="margin-bottom:4px;"></div>
+          <h3 id="modalTitle" style="font-size:1.35rem; font-weight:800;"></h3>
+        </div>
+        <button class="modal-close" type="button" onclick="closeProjectModal()" aria-label="Close">✕</button>
+      </div>
+
+      <div class="modal-tabs">
+        <button class="modal-tab active" data-tab="overview" onclick="switchModalTab('overview')" data-i18n="modalTabOverview">ภาพรวม &amp; สถาปัตยกรรม</button>
+        <button class="modal-tab" data-tab="steps" onclick="switchModalTab('steps')" data-i18n="modalTabSteps">ขั้นตอนพัฒนาตั้งแต่ต้นจนจบ</button>
+        <button class="modal-tab" data-tab="challenges" onclick="switchModalTab('challenges')" data-i18n="modalTabChallenges">โจทย์ยากและการแก้ปัญหาจริง</button>
+      </div>
+
+      <div id="modalBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="./assets/app.js"></script>
+</body>
+</html>
